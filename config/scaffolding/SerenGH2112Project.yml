@@ -14,6 +14,20 @@ packages:
   gitUsername: ArtiKhare
   gitBranch: main
 services:
+- serviceName: project.serengh2112.integrations:en
+  packages:
+  - name: SerenGH2112Project
+    version: "1.0"
+  - name: SubstractPublicSvcPackage
+    version: "3.0"
+- serviceName: pub.security:encrypt
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1406
+- serviceName: pub.security:decrypt
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1406
 - serviceName: project.serengh2112.integrations:gitlabfs
   packages:
   - name: SerenGH2112Project
