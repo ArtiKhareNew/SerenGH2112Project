@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<IDataXMLCoder version="1.0">
+  <record javaclass="com.wm.data.ISMemDataImpl">
+    <array name="StreamingConfiguration" type="record" depth="1">
+      <record javaclass="com.wm.data.ISMemDataImpl">
+        <value name="name">SerenGH2112Project_project.serengh2112.streaming.connections:EmbeddedMessaging</value>
+        <value name="description">This is the default embedded messaging account</value>
+        <value name="package">SerenGH2112Project</value>
+        <value name="type">Universal Messaging</value>
+        <value name="clientId">EMd5cebf400b9e43a09a9a880f09a21f93</value>
+        <value name="enabled">false</value>
+        <value name="other_properties">streaming.connection.factory=embeddedMessaging</value>
+        <value name="dynamic_properties">jms.username=admin
+jms.password=*****
+um.server.url=nhp://stage00-prod731523-um-0.int-prod731523.svc.cluster.local:9000/</value>
+        <value name="securityProtocol"></value>
+        <value name="truststoreAlias"></value>
+        <value name="keystoreAlias"></value>
+        <value name="keystoreKeyAlias"></value>
+      </record>
+    </array>
+  </record>
+</IDataXMLCoder>
